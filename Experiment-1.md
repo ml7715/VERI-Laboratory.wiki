@@ -1,1 +1,1 @@
-#Experiment 1: Schematic capture using Quartus II - 7-Segment Display
+##Experiment 1: Schematic capture using Quartus II - 7-Segment Display
