@@ -1,1 +1,30 @@
 ##Experiment 1: Schematic capture using Quartus II - 7-Segment Display
+
+In order to get familiar with the tool used in the experiment a sample compiled project **"ex1sol.sof"** was downloaded from the lab webpage and transferred to the FPGA.
+The solution was then transferred to the FPGA as can be seen in the image below.
+
+![Solution sent to FPGA](VERI/Extra/part1/ex1/Ex1SolTry2.PNG)
+
+Changing the state of the four switches on the FPGA the hexadecimal number displayed on the 7-segment display is changed consequently.
+
+The project **"ex1"** was then created and the target device set to Cyclone V 5CSEMA5F31C6. The circuit schematic was imported from the file included in the lab website and the logic driving **out[4]** was added to the circuit schematic:
+
+![out[4] logic](VERI/Extra/part1/ex1/ex1Schematic.PNG)
+
+After doing so a symbol was created in order to encapsulate the circuit completed previously.
+The symbol created was then added to the top level design and linked to input and output pins, as shown below.
+
+![ex1 symbol](VERI/Extra/part1/ex1/Ex1BDF.PNG)
+
+The design was then compiled using the Start Analysis and Elaboration utility. After doing so the pin planner was used in order to connect the FPGA hardware to the circuit used.
+
+![Pin Planner ex1](VERI/Extra/part1/ex1/PinPlannerEx1.PNG)
+
+The design was then compiled fully and transferred to the FPGA. The circuit works as expected on the device.
+
+The Time
+
+ 
+
+
+
