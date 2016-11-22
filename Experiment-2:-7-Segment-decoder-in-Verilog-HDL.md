@@ -35,8 +35,7 @@ The analyze currrent file utility was then used to detect any errors in the veri
 The top design was then defined in verilog and the original ex2_top bdf file was removed from the file hierarchy.
 
 ```verilog
-module ex2(SW,
-					HEX0);
+module ex2(SW, HEX0);
 
 	input [3:0] SW;
 	output [6:0] HEX0;
