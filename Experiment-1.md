@@ -28,9 +28,13 @@ The TimeQuest Timing Analyzer tool was then used to analyze the delay of the cir
 
 ![0 degree model datasheet](VERI/Extra/part1/ex1/RiseAndFall0degree.PNG)
 
-*On the other hand set the Operating Conditions to Slow 1100mV 85°C Model the following Datasheet was produced:  
+* On the other hand set the Operating Conditions to Slow 1100mV 85°C Model the following Datasheet was produced:  
 
 ![85 degree model datasheet](VERI/Extra/part1/ex1/RiseAndFall85degree.PNG)
+
+In the two datasheets produced RR indicates
+
+As we can see from the datasheet the 0°C Model is faster then the 85°C Model. This is because as the temperature of a circuit decreases the transition in the digital gates happens faster.
 
  
 
