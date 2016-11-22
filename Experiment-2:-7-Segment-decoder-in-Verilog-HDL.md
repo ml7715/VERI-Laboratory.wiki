@@ -31,6 +31,8 @@ module hex_to_7seg (out, in);
 endmodule
 ```
 
+The module created implements a truth table which maps a 4 bit binary input to correspondent hexadecimal value to display on the seven segment display.  
+
 The Analyze Currrent File utility was then used to detect any errors in the verilog file.
 The top design was then defined in verilog and the original ex2_top bdf file was removed from the file hierarchy.
 
