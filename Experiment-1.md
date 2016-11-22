@@ -22,7 +22,15 @@ The design was then compiled using the Start Analysis and Elaboration utility. A
 
 The design was then compiled fully and transferred to the FPGA. The circuit works as expected on the device.
 
-The Time
+The TimeQuest Timing Analyzer tool was then used to analyze the delay of the circuit in two different conditions.
+
+* Setting the Operation Conditions to Slow 1100mV 0°C Model the following Datasheet was obtained:
+
+![0 degree model datasheet](VERI/Extra/part1/ex1/RiseAndFall0degree.PNG)
+
+*On the other hand set the Operating Conditions to Slow 1100mV 85°C Model the following Datasheet was produced:  
+
+![85 degree model datasheet](VERI/Extra/part1/ex1/RiseAndFall85degree.PNG)
 
  
 
