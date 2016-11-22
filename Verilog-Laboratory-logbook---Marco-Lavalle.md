@@ -1,5 +1,3 @@
-# Verilog Laboratory logbook - Marco Lavalle
-
 ## Contents:
 
 ### PART I - Schematic to Verilog
