@@ -31,7 +31,7 @@ module hex_to_7seg (out, in);
 endmodule
 ```
 
-The analyze currrent file utility was then used to detect any errors in the verilog file.
+The Analyze Currrent File utility was then used to detect any errors in the verilog file.
 The top design was then defined in verilog and the original ex2_top bdf file was removed from the file hierarchy.
 
 ```verilog
@@ -44,3 +44,10 @@ module ex2(SW, HEX0);
 
 endmodule
 ```
+
+Instead of using the pin assignment editor as done in the previous experiment, the pin_assignment.txt file was downloaded from the lab webpage and imported in the ex2_top.qsf file.
+In this way the pins required by the experiments are assigned automatically by the qsf file.
+
+The complete design was then compiled and transferred to the FPGA. The solution worked as expected.
+
+The verilog modules created were moved to the **"my_lib"** folder to be ready available for the next experiments.
