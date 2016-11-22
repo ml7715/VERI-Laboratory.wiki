@@ -1,5 +1,3 @@
-##Experiment 1: Schematic capture using Quartus II - 7-Segment Display
-
 In order to get familiar with the tool used in the experiment a sample compiled project **"ex1sol.sof"** was downloaded from the lab webpage and transferred to the FPGA.
 The solution was then transferred to the FPGA as can be seen in the image below.
 
