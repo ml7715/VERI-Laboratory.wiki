@@ -1,7 +1,7 @@
 In order to get familiar with the tool used in the experiment a sample compiled project **"ex1sol.sof"** was downloaded from the lab webpage and transferred to the FPGA.
 The solution was then transferred to the FPGA as can be seen in the image below.
 
-![Solution sent to FPGA](download.jpg)
+![Solution sent to FPGA](VERI/Extra/part1/ex1/Ex1SolTry2.PNG)
 
 Changing the state of the four switches on the FPGA the hexadecimal number displayed on the 7-segment display is changed consequently.
 
