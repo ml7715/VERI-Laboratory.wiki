@@ -30,3 +30,18 @@ module hex_to_7seg (out, in);
 		endcase
 endmodule
 ```
+
+The analyze currrent file utility was then used to detect any errors in the verilog file.
+The top design was then defined in verilog and the original ex2_top bdf file was removed from the file hierarchy.
+
+```verilog
+module ex2(SW,
+					HEX0);
+
+	input [3:0] SW;
+	output [6:0] HEX0;
+	
+	hex_to_7seg SEG0(HEX0, SW);
+
+endmodule
+```
