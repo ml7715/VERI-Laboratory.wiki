@@ -7,7 +7,7 @@
 * [[Experiment 1|Experiment 1: Schematic capture using Quartus II   7 Segment Display]]: Schematic capture using Quartus II - 7-Segment Display
 * [[Experiment 2|Experiment 2: 7 Segment decoder in Verilog HDL]]: 7-Segment decoder in Verilog HDL
 * [[Experiment 3|Experiment 3: 10 bit binary switch values on three 7 segment displays]]: Test yourself - 10-bit binary switch values on three 7-segment displays
-* [Experiment 4](): Displaying 10-bit binary as BCD digits on the 7-segment displays
+* [[Experiment 4|Experiment 4: Displaying 10-bit binary as BCD digits on the 7-segment displays]]: Displaying 10-bit binary as BCD digits on the 7-segment displays
 
 ### PART II - Counters and FSMs
 
