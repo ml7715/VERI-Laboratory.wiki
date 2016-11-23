@@ -87,11 +87,11 @@ endmodule
 
 The design was then compiled. The compilation report obtained was the following:
 
-![Compilation Report 10-bits](https://github.com/ml7715/VERI-Laboratory/blob/master/Veri/Extra/part1/ex4/numComponents10bits.PNG)
+![Compilation Report 10-bits](https://github.com/ml7715/VERI-Laboratory/blob/master/VERI/Extra/part1/ex4/numComponents10bits.PNG)
 
 On the other hand compiling the 16-bit binary to BCD design we obtain:
 
-![Compilation Report 16-bits](https://github.com/ml7715/VERI-Laboratory/blob/master/Veri/Extra/part1/ex4/numComponents16bits.PNG)
+![Compilation Report 16-bits](https://github.com/ml7715/VERI-Laboratory/blob/master/VERI/Extra/part1/ex4/numComponents16bits.PNG)
 
 As we can see the 16-bit module uses the same resources as the 10-bit one as Quartus optimized the the design after recognizing that six inputs were conntected to ground and only 12 of the outputs were connected to output pins in the FPGA.
 
