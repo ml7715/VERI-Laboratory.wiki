@@ -1,7 +1,7 @@
 In order to design a 10-bit binary to BCD converted the basic blog add3_ge5 was designed.
 The block adds 3 to the input when it is bigger then 5, and mirrors the input to the output otherwise. This prevents each of the outputs to the 7-segment displays to be greater than 9 as they represent binary coded decimal. The basic functionality of the **add3_ge5** block is the following: as each of the bits of the initial binary number is shifted one position to the left a decimal step is performed when necessary, as we can see illustrated in the image below.
 
-![add3_ge5 functionality](https://github.com/ml7715/VERI-Laboratory/VERI/Extra/part1/ex4/adjust.PNG)
+![add3_ge5 functionality](/VERI/Extra/part1/ex4/adjust.PNG)
 
 The implementation of the module in verilog is the following:
 
