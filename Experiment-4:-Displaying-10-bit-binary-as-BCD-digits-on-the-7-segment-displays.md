@@ -1,7 +1,9 @@
 In order to design a 10-bit binary to BCD converted the basic blog add3_ge5 was designed.
 The block adds 3 to the input when it is bigger then 5, and mirrors the input to the output otherwise. This prevents each of the outputs to the 7-segment displays to be greater than 9 as they represent binary coded decimal. The basic functionality of the **add3_ge5** block is the following: as each of the bits of the initial binary number is shifted one position to the left a decimal step is performed when necessary, as we can see illustrated in the image below.
 
-!
+![add3_ge5 functionality](/VERI/Extra/part1/ex4/adjust.PNG)
+
+The implementation of the module in verilog is the following:
 
 ```verilog
 module add3_ge5(w,a);
@@ -33,7 +35,9 @@ endmodule
 
 The basic block designed was then used in the top design linking each sub-component as illustrated in the design below, reducing the scheme to 10-bits and removing unnecessary components.
 
-!
+![bin to bcd 16 bits](/VERI/Extra/part1/ex4/bin_to_bcd_16.PNG)
+
+The implementation in the verilog is the following:
 
 ```verilog
 module bin2bcd_10 (B, BCD_0, BCD_1, BCD_2, BCD_3);
@@ -80,3 +84,15 @@ module bin2bcd_10 (B, BCD_0, BCD_1, BCD_2, BCD_3);
 	assign BCD_3 = {3'b000,a10[3]};	
 endmodule
 ```
+
+The design was then compiled. The compilation report obtained was the following:
+
+![Compilation Report 10-bits](/Veri/Extra/part1/ex4/numComponents10bits.PNG)
+
+On the other hand compiling the 16-bit binary to BCD design we obtain:
+
+![Compilation Report 16-bits](/Veri/Extra/part1/ex4/numComponents16bits.PNG)
+
+As we can see the 16-bit module uses the same resources as the 10-bit one as Quartus optimized the the design after recognizing that six inputs were conntected to ground and only 12 of the outputs were connected to output pins in the FPGA.
+
+For inputs of 16-bits or lower we can therefore use the 16-bit version of the design.
