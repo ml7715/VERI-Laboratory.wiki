@@ -10,10 +10,10 @@ The IP Catalog was then used to generate the ROM.v block in verilog.
 
 To verify the functionality of the ROM a design was created:
 
-![schematics]()
+![schematics](https://github.com/ml7715/VERI-Laboratory/blob/master/VERI/Extra/part3/ex12/schematics.PNG)
 
 The value contained at the address selected using the switches is displayed on the 7-seg displays.
 
-![7-seg displays output](https://github.com/ml7715/VERI-Laboratory/tree/master/VERI/Extra/pictures/IMG_20161129_113901.jpg)
+![7-seg displays output](https://github.com/ml7715/VERI-Laboratory/blob/master/VERI/Extra/pictures/IMG_20161129_113901.jpg)
 
-When selecting the address    using the switched, the value     is shown on the 7-seg displays as we expect.
+When selecting the address 0x3FF using the switched, the value 0x1FC is shown on the 7-seg displays as we expect.
