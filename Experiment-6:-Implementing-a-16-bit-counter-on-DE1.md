@@ -147,3 +147,5 @@ endmodule
 ```
 
 Instead of following the schematics the output of tick_50000 was fed directly to the clock input of counter_16 as suggested by the GTA staff in order to simplify the design and use less resources on the FPGA.
+
+The final design was then tested on the FPGA and proved to be working.
