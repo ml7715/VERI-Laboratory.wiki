@@ -16,7 +16,7 @@
 * [[Experiment 5|Experiment 5: Designing a Counter]]: Designing a Counter
 * [[Experiment 6|Experiment 6: Implementing a 16-bit counter on DE1]]: Implementing a 16-bit counter on DE1
 * [[Experiment 7|Experiment 7: Linear Feedback Shift Register (LFSR) and PRBS]]: Linear Feedback Shift Register (LFSR) and PRBS
-* [[Experiment 8|Experiment 8: Staring line delay circuit]]: Staring line delay circuit
+* [[Experiment 8|Experiment 8: Starting line delay circuit]]: Starting line delay circuit
 * [[Experiment 9|Experiment 9: A Reaction Meter]]: A Reaction Meter
 
 ### PART III - Analogue I/O and SPI serial Interface
