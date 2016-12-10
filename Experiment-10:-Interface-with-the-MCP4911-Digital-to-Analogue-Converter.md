@@ -94,14 +94,14 @@ In order to verify that the behaviour of the DAC is the one expected the oscillo
 
 * DAC_SCK(TP3)
 
-![DAC_SCK(TP3)](IMG_20161129_102851.jpg)
+![DAC_SCK(TP3)](https://github.com/ml7715/VERI-Laboratory/blob/master/VERI/Extra/pictures/IMG_20161129_102851.jpg)
 
 * DAC_SDI(TP1)
 
-![DAC_SDI(TP1)](IMG_20161129_103003.jpg)
+![DAC_SDI(TP1)](https://github.com/ml7715/VERI-Laboratory/blob/master/VERI/Extra/pictures/IMG_20161129_103003.jpg)
 
 * DAC_CS(TP2)
 
-![DAC_CS(TP2)](IMG_20161129_103150.jpg)
+![DAC_CS(TP2)](https://github.com/ml7715/VERI-Laboratory/blob/master/VERI/Extra/pictures/IMG_20161129_103150.jpg)
 
 The waveforms obtained correspond to those predicted by Modelsim.
