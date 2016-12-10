@@ -1,0 +1,19 @@
+The purpose of this experiment is to create a 1Kx10 ROM containing the values of a sine wave which will drive out DAC chip.
+
+The relationship between the contenct of the ROM and its address A[9:0] is the following:
+
+D[9:0] = int(511*sin(A[9:0]*2*pi/1024)+512) *A offset of 512 is added to the equation as the input of the DAC ranges from 0 to 1023*
+
+Before creating the ROM a mif file defining the content of the ROM was generated using the Matlab scipt provided on the experiment webpage.
+
+The IP Catalog was then used to generate the ROM.v block in verilog.
+
+To verify the functionality of the ROM a design was created:
+
+![schematics]()
+
+The value contained at the address selected using the switches is displayed on the 7-seg displays.
+
+![7-seg displays output](https://github.com/ml7715/VERI-Laboratory/tree/master/VERI/Extra/pictures/IMG_20161129_113901.jpg)
+
+When selecting the address    using the switched, the value     is shown on the 7-seg displays as we expect.
