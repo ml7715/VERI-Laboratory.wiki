@@ -84,4 +84,4 @@ When KEY[3] is pressed the LEDs start lighting up one after the other.
 
 When the LEDs turn off the counter starts counting the amount of microseconds elapsed until KEY[0] is pressed.
 
-![FPGA2](https://github.com/ml7715/VERI-Laboratory/blob/master/VERI/Extra/pictures/IMG_20161125_113009.jpg)
+![FPGA2](https://github.com/ml7715/VERI-Laboratory/blob/master/VERI/Extra/pictures/IMG_20161125_113038.jpg)
