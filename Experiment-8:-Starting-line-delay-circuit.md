@@ -252,3 +252,11 @@ endmodule
 ```
 
 The design was then compiled and sent to the FPGA. The design proved to be working.
+
+When KEY[3] is pressed the lfsr starts producing random values and the LEDs light up one after the other.
+
+![FPGA1](https://github.com/ml7715/VERI-Laboratory/blob/master/VERI/Extra/pictures/IMG_20161125_102409.jpg)
+
+When all the LEDs light up, the delay block stops generating random values. After a random amount of time (250*the value on the 7-seg displays), the LEDs go off.
+
+![FPGA2](https://github.com/ml7715/VERI-Laboratory/blob/master/VERI/Extra/pictures/IMG_20161125_102433.jpg)
