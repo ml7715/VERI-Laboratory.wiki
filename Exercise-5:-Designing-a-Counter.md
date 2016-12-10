@@ -45,5 +45,5 @@ The commands entered create a clock enable wave and an hexadecimal count wave; t
 
 The output obtained was the following:
 
-[Simulation Output](https://)
+[Simulation Output](https://github.com/ml7715/VERI-Laboratory/blob/master/VERI/Extra/part2/ex5/sim_counter8.PNG)
  
