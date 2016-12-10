@@ -6,7 +6,7 @@ An example of LFSR implementing the polynomial 1+X^3+X^4 is the following:
 
 In order to implement the polynomial 1+X+X^7 on the other end the 7th and 1st output of a 7-bit shift-register are fed to an xor gate and then to the input of the shift-register itself.
 
-Before implementing the circuit in verilog the value produced by the LFSR were calculated manually;
+Before implementing the circuit in verilog the values produced by the LFSR were calculated manually;
 The outputs obtained when the shift register is initialized to 7'b1 are: 1, 3, 7, 1F, 3F, 7F, 7E, 7D, 7A, 75.
 
 The LFSR was then implemented in verilog as follows:
