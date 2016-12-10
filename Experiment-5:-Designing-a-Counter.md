@@ -68,7 +68,7 @@ vsim> restart
 vsim> do ./tb_counter.do
 ```
 
-Finally the step command was used to examine how the output produced changed as we step through the verilog code simulated.
+Finally the step command was used to examine how the output produced changed as we step through the verilog code simulated:
 
 ![Step command](https://github.com/ml7715/VERI-Laboratory/blob/master/VERI/Extra/part2/ex5/stepping.PNG)
  
