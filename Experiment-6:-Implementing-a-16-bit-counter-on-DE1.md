@@ -43,9 +43,7 @@ module ex6(CLOCK_50, KEY, HEX0, HEX1, HEX2, HEX3, HEX4);
 	wire tick;
 	wire [3:0] b0, b1, b2, b3, b4;
 	
-	tick_50000 tck(CLOCK_50, tick);
-	
-	counter_16 C(tick, ~KEY[0], ~KEY[1], count);
+	counter_16 C(CLOCK_50, ~KEY[0], ~KEY[1], count);
 	
 	bin2bcd_16 B(count, b0, b1, b2, b3, b4);
 	
@@ -76,3 +74,76 @@ The predicted maximum frequencies for this circuit under the highest and lowest 
 Furthermore we can notice that the TimeQuest entry is red: this is because the longest path of the circuit takes more time to complete than the clock period allows.
 
 The design was then sent to the FPGA and tested.
+
+As part of the *Test-yourself Task* a cascade counter was created using the following circuit schematics:
+
+![schematics2](https://github.com/ml7715/VERI-Laboratory/blob/master/VERI/Extra/part2/ex6/shematics2.PNG)
+
+In order to implement the circuit a tick_50000 module was used to reduce the clock. This will allow us to see the counter changing on the FPGA.
+The tick_50000 module was implemented in verilog:
+
+```verilog
+module tick_50000(CLOCK_IN, CLK_OUT);
+
+	parameter NBIT = 16;
+	
+	input CLOCK_IN;
+	output CLK_OUT;
+	
+	reg [NBIT-1:0] count;
+	
+	reg CLK_OUT;
+	
+	initial 
+		begin
+			count = 16'd24999;
+			CLK_OUT = 1'b0;
+		end
+	
+	always @ (posedge CLOCK_IN)
+		begin
+			if(count == 16'b0)
+				begin
+					CLK_OUT <= ~CLK_OUT;
+					count <= 16'd24999;
+				end
+			else
+				begin
+					count <= count - 1'b1;
+				end
+		end
+
+endmodule
+```
+
+tick_50000 was implemented as a decreasing counter: whenever the count value reaches 0 the clock value is inverted and the count value is reset to 24999.
+
+The top design specified was the following:
+
+```verilog
+module ex6(CLOCK_50, KEY, HEX0, HEX1, HEX2, HEX3, HEX4);
+	
+	input CLOCK_50;
+	input [1:0] KEY;
+	output [6:0] HEX0, HEX1, HEX2, HEX3, HEX4;
+	
+	wire [15:0] count;
+	wire tick;
+	wire [3:0] b0, b1, b2, b3, b4;
+	
+	tick_50000 tck(CLOCK_50, tick);
+	
+	counter_16 C(tick, ~KEY[0], ~KEY[1], count);
+	
+	bin2bcd_16 B(count, b0, b1, b2, b3, b4);
+	
+	hex_to_7seg SEG0(HEX0, b0);
+	hex_to_7seg SEG1(HEX1, b1);
+	hex_to_7seg SEG2(HEX2, b2);
+	hex_to_7seg SEG3(HEX3, b3);
+	hex_to_7seg SEG4(HEX4, b4);
+	
+endmodule
+```
+
+Instead of following the schematics the output of tick_50000 was fed directly to the clock input of counter_16 as suggested by the GTA staff in order to simplify the design and use less resources on the FPGA.
