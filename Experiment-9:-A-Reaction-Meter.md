@@ -77,3 +77,11 @@ endmodule
 The output on the 7-segment displays is driven by the counter_16 block, and display the value of the counter. 
 
 The input and outputs were assigned to the FPGA using the pin_assignment txt file. The design was then compiled and sent to the FPGA. The result obtained was the one expected.
+
+When KEY[3] is pressed the LEDs start lighting up one after the other.
+
+![FPGA1](https://github.com/ml7715/VERI-Laboratory/blob/master/VERI/Extra/pictures/IMG_20161125_113009.jpg)
+
+When the LEDs turn off the counter starts counting the amount of microseconds elapsed until KEY[0] is pressed.
+
+![FPGA2](https://github.com/ml7715/VERI-Laboratory/blob/master/VERI/Extra/pictures/IMG_20161125_113009.jpg)
