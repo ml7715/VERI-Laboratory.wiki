@@ -73,4 +73,6 @@ The predicted maximum frequencies for this circuit under the highest and lowest 
 
 ![freq low temp](https://github.com/ml7715/VERI-Laboratory/blob/master/VERI/Extra/part2/ex6/max_freq_low_temp.PNG)
 
+Furthermore we can notice that the TimeQuest entry is red: this is because the longest path of the circuit takes more time to complete than the clock period allows.
 
+The design was then sent to the FPGA and tested.
