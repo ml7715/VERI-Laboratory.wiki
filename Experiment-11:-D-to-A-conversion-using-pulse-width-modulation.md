@@ -54,3 +54,9 @@ module ex11(CLOCK_50, SW, DAC_CS, DAC_SDI, DAC_LD, DAC_SCK, PWM_OUT);
 	
 endmodule
 ```
+
+The oscilloscope was used to measure the voltage ranges at TP9. The output ranges from 0V to 3.3V as expected.
+
+![TP9 min](https://github.com/ml7715/VERI-Laboratory/tree/master/VERI/Extra/pictures/IMG_20161129_110727.jpg)
+
+![TP9 max](https://github.com/ml7715/VERI-Laboratory/tree/master/VERI/Extra/pictures/IMG_20161129_110739.jpg)
