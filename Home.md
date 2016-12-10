@@ -1,6 +1,6 @@
 #Verilog Laboratory logbook - Marco Lavalle
 
-[DE1](https://github.com/ml7715/VERI-Laboratory/blob/master/VERI/Extra/part1/DE1.PNG)
+![DE1](https://github.com/ml7715/VERI-Laboratory/blob/master/VERI/Extra/part1/DE1.PNG)
 
 ## Contents:
 
