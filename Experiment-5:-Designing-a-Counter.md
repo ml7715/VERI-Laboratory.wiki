@@ -46,4 +46,29 @@ The commands entered create a clock enable wave and an hexadecimal count wave; t
 The output obtained was the following:
 
 ![Simulation Output](https://github.com/ml7715/VERI-Laboratory/blob/master/VERI/Extra/part2/ex5/sim_counter8.PNG)
+
+In order to simulate the counter more easily a do-file was created with the following commands:
+
+```verilog
+add wave clock enable
+add wave -hexadecimal count
+force clock 0 0, 1 10ns -repeat 20ns
+force enable 1
+run 100ns
+force enable 0
+run 100ns
+force enable 1
+run 1000ns
+```
+
+The do-file was then saved and executed:
+
+```
+vsim> restart
+vsim> do ./tb_counter.do
+```
+
+Finally the step command was used to examine how the output produced changed as we step through the verilog code simulated.
+
+![Step command](https://github.com/ml7715/VERI-Laboratory/blob/master/VERI/Extra/part2/ex5/stepping.PNG)
  
