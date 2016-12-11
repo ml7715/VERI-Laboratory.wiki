@@ -39,4 +39,4 @@ Output of pwm:
 
 The sine waves produced have a frequency of approximately 10Hz.
 
-The oscilloscope automatically corrected the output of the pwm to a sine wave, however the original output is not a perfect sine wave but is a segmented sine wave as we will see in the following experiments.
+The oscilloscope automatically corrected the output of the DAC to a sine wave, however the original output is not a perfect sine wave but is a segmented sine wave as we will see in the following experiments.
