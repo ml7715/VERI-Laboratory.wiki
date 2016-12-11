@@ -94,3 +94,5 @@ module processor (sysclk, tick, SW, data_in, data_out, data_valid, hex0, hex1, h
 		
 endmodule
 ```
+
+The design was then compiled and sent to the FPGA. The digital design worked as expected.
