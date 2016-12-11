@@ -8,9 +8,28 @@ Before creating the ROM a mif file defining the content of the ROM was generated
 
 The IP Catalog was then used to generate the ROM.v block in verilog.
 
-To verify the functionality of the ROM a design was created:
+To verify the functionality of the ROM a top design was created:
 
 ![schematics](https://github.com/ml7715/VERI-Laboratory/blob/master/VERI/Extra/part3/ex12/schematics.PNG)
+
+top design in verilog:
+```verilog
+module ex12(CLOCK_50, SW, HEX0, HEX1, HEX2);
+
+	input CLOCK_50;
+	input [9:0] SW;
+	output [6:0] HEX0, HEX1, HEX2;
+	
+	wire[9:0] data;
+
+	ROM r(SW, CLOCK_50, data);
+
+	hex_to_7seg h0(HEX0, data[3:0]);
+	hex_to_7seg h1(HEX1, data[7:4]);
+	hex_to_7seg h2(HEX2, {2'b0, data[9:8]});
+
+endmodule
+```
 
 The value contained at the address selected using the switches is displayed on the 7-seg displays.
 
