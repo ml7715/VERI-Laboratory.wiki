@@ -20,7 +20,7 @@ In particular from the block schematics we can see that the write address is gen
 
 * The rest of the feedback loop is identical to the one from the previous experiment;
 
-The delayed signal is attenuate by a factor a 2 before being summed to the input signal. In order to do that the 9-bit output obtained from the RAM was sign extended by one bit.
+The delayed signal is attenuated by a factor a 2 before being summed to the input signal. In order to do that the 9-bit output obtained from the RAM was sign extended by one bit.
 
 * in order to display the delay value in milliseconds on the 7-seg displays the value of SW[8:0] is multiplied by 1638 (SW[8:0] x 16 x 0.1 ms (delay between the read and write samples) x 1024). The most significant 10-bits (division by 1024) of the 20-bit product are then converted to BCD and displayed on the 7-seg displays.
 
