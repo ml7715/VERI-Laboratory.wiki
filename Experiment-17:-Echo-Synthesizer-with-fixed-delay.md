@@ -127,3 +127,4 @@ module ex17 (CLOCK_50, SW, HEX0, HEX1, HEX2,
 endmodule
 ```
 
+The design was compiled and sent to the FPGA. The implementation of the echo synthesized worked as expected.
