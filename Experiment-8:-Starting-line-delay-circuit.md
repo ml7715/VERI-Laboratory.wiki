@@ -257,6 +257,6 @@ When KEY[3] is pressed the lfsr starts producing random values and the LEDs ligh
 
 ![FPGA1](https://github.com/ml7715/VERI-Laboratory/blob/master/VERI/Extra/pictures/IMG_20161125_102409.jpg)
 
-When all the LEDs light up, the delay block stops generating random values. After a random amount of time (250*the value on the 7-seg displays), the LEDs go off.
+When all the LEDs light up, the delay block stops generating random values. After a random amount of time (250*the value on the 7-seg displays), the LEDs turn off.
 
 ![FPGA2](https://github.com/ml7715/VERI-Laboratory/blob/master/VERI/Extra/pictures/IMG_20161125_102433.jpg)
