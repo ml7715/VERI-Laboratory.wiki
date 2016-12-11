@@ -37,6 +37,6 @@ Output of pwm:
 
 ![pwm output](https://github.com/ml7715/VERI-Laboratory/blob/master/VERI/Extra/pictures/IMG_20161129_115646.jpg)
 
-The sine waves produced have a frequency of approximately 10 Hz.
+The sine waves produced have a frequency of approximately 10Hz.
 
 The oscilloscope automatically corrected the output of the pwm to a sine wave, however the original output is not a perfect sine wave but is a segmented sine wave as we will see in the following experiments.
