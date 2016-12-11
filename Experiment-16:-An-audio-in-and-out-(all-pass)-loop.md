@@ -64,5 +64,34 @@ The design was then extended: the processor module was modified in order to ampl
 The verilog design of the new processing unit is the following:
 
 ```verilog
+module processor (sysclk, data_in, data_out);
 
+	input				sysclk;		// system clock
+	input [9:0]		data_in;		// 10-bit input data
+	output [9:0] 	data_out;	// 10-bit output data
+
+	wire				sysclk;
+	wire [9:0]		data_in;
+	reg [9:0] 		data_out;
+	wire [9:0]		x,y;
+
+	parameter 		ADC_OFFSET = 10'h181;
+	parameter 		DAC_OFFSET = 10'h200;
+
+	assign x = data_in[9:0] - ADC_OFFSET;		// x is input in 2's complement
+	
+	// This part should include your own processing hardware 
+	// ... that takes x to produce y
+	// ... In this case, it is ALL PASS.
+	assign y = x << 2;
+	
+	//  Now clock y output with system clock
+	always @(posedge sysclk)
+		data_out <=  y + DAC_OFFSET;
+		
+endmodule
 ```
+
+In order to multiply the intensity of the input signal by 4, the 2's complement representation of the input was shifted left by 2.
+
+The design was compiled and sent to the FPGA. The output signal obtained was the one expected: the audio output obtained was either amplified or distorted.
