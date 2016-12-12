@@ -33,3 +33,5 @@ The TimeQuest Timing Analyzer tool was then used to analyze the delay of the cir
 In the two datasheets produced RR indicates input rise time of the digital path analyzed, while RF, FR and FF represent respectively the input fall time, the output rise time and the output fall time of the digital path.
 
 As we can see from the datasheet the 0°C Model is faster then the 85°C Model. This is because as the temperature of a circuit decreases the transition in the digital gates happens faster.
+
+The design uses only 4 out of the 32,070 ALMs and 11 of the 457 I/O pins.
