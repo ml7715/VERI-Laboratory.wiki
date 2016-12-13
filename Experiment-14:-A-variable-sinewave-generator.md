@@ -1,6 +1,6 @@
 This experiment consists in creating a variable sinewave generator. In order to do so on every sample period the address of the ROM generated in Experiment 12 is advanced by a value specified by the switches.
 
-We know that in Experiment the address of the ROM is increased by the counter every 10^-4 seconds, therefore the sampling frequency is 10kHz; we take 1024 samples, so the frequency of the signal produced is 10000/1024. If we increase the address by an arbitrary value each time, then the frequency of the wave will be multiplied by SW[9:0]*10000/1024.
+We know that in Experiment 13 the address of the ROM is increased by the counter every 10^-4 seconds, therefore the sampling frequency is 10kHz; we take 1024 samples, so the frequency of the signal produced is 10000/1024. If we increase the address by an arbitrary value each time, then the frequency of the wave will be multiplied by SW[9:0]*10000/1024.
 
 In order to implement the circuit the following block diagram was provided:
 
