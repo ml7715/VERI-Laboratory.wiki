@@ -2,7 +2,8 @@ The purpose of this experiment is to create a 1Kx10 ROM containing the values of
 
 The relationship between the contenct of the ROM and its address A[9:0] is the following:
 
-D[9:0] = int(511*sin(A[9:0]*2*pi/1024)+512) *A offset of 512 is added to the equation as the input of the DAC ranges from 0 to 1023*
+D[9:0] = int(511*sin(A[9:0]*2*pi/1024)+512) 
+A offset of 512 is added to the equation as the input of the DAC ranges from 0 to 1023
 
 Before creating the ROM a mif file defining the content of the ROM was generated using the Matlab scipt provided on the experiment webpage.
 
