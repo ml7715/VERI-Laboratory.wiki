@@ -140,7 +140,7 @@ The last block to implement is the finite state machine which drives the digital
 The finite state machine implemented has three states: WAIT_TRIGGER = 2'd0, LIGHT_UP_LEDS = 2'd1, WAIT_FOR_TIMEOUT = 2'd2.
 
 * The initial state of the finite state machine is WAIT_TRIGGER; in this state the fsm waits for KEY[3] to be pressed to start the line delay circuit, when KEY[3] is pressed the fsm transitions to the state LIGHT_UP_LEDS;
-* In the state LIGHT_UP_LEDS the 10 leds are lit up one after the other starting from led0. This feature is implemented using a counter which lights up a new led every 2500 cycles of tick_50000. When all the LEDs are lit up the state WAIT_FOR_TIMEOUT is entered;
+* In the state LIGHT_UP_LEDS the 10 leds are lit up one after the other starting from led0. This feature is implemented using a counter which lights up a new led every 500 cycles of tick_50000. When all the LEDs are lit up the state WAIT_FOR_TIMEOUT is entered;
 * In the state WAIT_FOR_TIMEOUT a start_delay signal is sent to the delay block, which starts counting. When the time_out signal is received from the delay block the fsm returns to the state WAIT_TRIGGER and the LEDs are turned off.
 
 formula_fsm verilog:
