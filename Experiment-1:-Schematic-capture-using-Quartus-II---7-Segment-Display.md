@@ -1,4 +1,4 @@
-In order to get familiar with the tool used in the experiment a sample compiled project **"ex1sol.sof"** was downloaded from the lab webpage and transferred to the FPGA.
+In order to get familiar with the tool used in the experiment a sample compiled project **"ex1sol.sof"** was downloaded from the lab webpage.
 The solution was then transferred to the FPGA as can be seen in the image below.
 
 ![Solution sent to FPGA](https://github.com/ml7715/VERI-Laboratory/blob/master/VERI/Extra/part1/ex1/Ex1SolTry2.PNG)
