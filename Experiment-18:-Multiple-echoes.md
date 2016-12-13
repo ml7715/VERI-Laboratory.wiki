@@ -2,7 +2,7 @@ In this experiment we designed a circuit to produce multiple echoes. In order to
 
 ![Flow graph](https://github.com/ml7715/VERI-Laboratory/blob/master/VERI/Extra/part4/ex18/flow_graph.PNG)
 
-In this the input signal is delayed by the FIFO block, attenuated and subtracted from the following input signal. By doing so multiple echoes are produced in the output signal. We do not add the delayed signal to the input signal as in this case we would have distortion; in order to obtain an acceptable output signal we subtract: subtracting two signals corresponds to adding the first signal with the second signal delayed by pi radiants.
+The input signal is delayed by the FIFO block, attenuated and subtracted from the following input signal. By doing so multiple echoes are produced in the output signal. We do not add the delayed signal to the input signal as in this case we would have distortion; in order to obtain an acceptable output signal we subtract: subtracting two signals corresponds to adding the first signal with the second signal delayed by pi radiants.
 
 The final design of the processor module in verilog is the following:
 ```verilog
